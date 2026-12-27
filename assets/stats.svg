@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">stardust's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 201, Total Commits  (last year) : 616, Total PRs: 188, Total Issues: 75, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 201, Total Commits  (last year) : 530, Total PRs: 190, Total Issues: 75, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 45.14962043407433;
+        stroke-dashoffset: 47.416145519649085;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >616</text>
+      >530</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >188</text>
+      >190</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
