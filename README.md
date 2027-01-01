@@ -2,7 +2,12 @@
 
 <p align="center">
   2009 年生，大学在读，专注于 AI 应用开发。<br>
-  <em>Born in 2009. I’m an undergraduate building AI applications.</em>
+  我想做出满足真实需求、让人每天都能放心使用的产品，为人类创造价值。
+</p>
+
+<p align="center">
+  <em>Born in 2009. I’m an undergraduate building AI applications.<br>
+  I want to build products that meet real needs, work reliably, and improve people’s lives.</em>
 </p>
 
 <h3 align="center">技术栈 · Tech Stack</h3>
