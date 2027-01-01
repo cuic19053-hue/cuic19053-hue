@@ -1,26 +1,37 @@
 <h2 align="center">stardust · AI Developer</h2>
 
 <p align="center">
-  2009 年生，大学在读，专注于 AI 应用开发。<br>
-  我想做出满足真实需求、让人每天都能放心使用的产品，为人类创造价值。
+  我出生于 2009 年，目前在读大学，平时主要开发 AI 应用。<br>
+  我也对 AI Infra 很感兴趣，尤其是支撑大模型训练和推理的系统。<br>
+  我想用扎实的技术做出稳定可靠的产品，解决人们在工作和生活中遇到的实际问题。
 </p>
 
 <p align="center">
-  <em>Born in 2009. I’m an undergraduate building AI applications.<br>
-  I want to build products that meet real needs, work reliably, and improve people’s lives.</em>
+  <em>I was born in 2009. I’m now an undergraduate building AI applications.<br>
+  I’m also interested in AI infrastructure, especially the systems behind LLM training and inference.<br>
+  I want to build reliable products that solve real problems in people’s everyday lives.</em>
 </p>
 
 <h3 align="center">技术栈 · Tech Stack</h3>
 
-<p align="center">
-  <strong>前端</strong> &nbsp; <code>TypeScript</code> <code>React</code> <code>Next.js</code><br>
-  <strong>后端</strong> &nbsp; <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code><br>
-  <strong>AI 应用</strong> &nbsp; <code>AI Agent</code> <code>RAG</code> <code>MCP</code> <code>多模态模型接入</code><br>
-  <strong>模型实验</strong> &nbsp; <code>LoRA</code> <code>MLX</code> <code>WebLLM</code> <code>WebGPU</code>
-</p>
+<div align="center">
+  <table align="center">
+    <thead>
+      <tr><th align="left">方向</th><th align="left">技术栈</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>AI Engineering</td><td>Agents · RAG · MCP</td></tr>
+      <tr><td>Frontend</td><td>TypeScript · React · Next.js</td></tr>
+      <tr><td>Backend</td><td>Python · FastAPI</td></tr>
+      <tr><td>Database</td><td>PostgreSQL · Redis</td></tr>
+      <tr><td>Deployment</td><td>Docker · Linux · Nginx</td></tr>
+      <tr><td>Engineering</td><td>Git · GitHub Actions · pytest</td></tr>
+    </tbody>
+  </table>
+</div>
 
 <h3 align="center">联系我 · Contact</h3>
 
 <p align="center">
-  <a href="mailto:cuic19053@gmail.com">cuic19053@gmail.com</a> &nbsp;·&nbsp; <a href="mailto:ch6666666123@qq.com">ch6666666123@qq.com</a>
+  <a href="mailto:cuic19053@gmail.com">cuic19053@gmail.com</a> &nbsp;·&nbsp; 微信：stardust_website
 </p>
