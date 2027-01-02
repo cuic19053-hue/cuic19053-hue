@@ -20,12 +20,11 @@
       <tr><th align="left">方向</th><th align="left">技术栈</th></tr>
     </thead>
     <tbody>
-      <tr><td>AI Engineering</td><td>Agents · RAG · MCP</td></tr>
-      <tr><td>Frontend</td><td>TypeScript · React · Next.js</td></tr>
-      <tr><td>Backend</td><td>Python · FastAPI</td></tr>
-      <tr><td>Database</td><td>PostgreSQL · Redis</td></tr>
-      <tr><td>Deployment</td><td>Docker · Linux · Nginx</td></tr>
-      <tr><td>Engineering</td><td>Git · GitHub Actions · pytest</td></tr>
+      <tr><td><strong>AI Engineering</strong></td><td>Python · FastAPI · RAG · MCP</td></tr>
+      <tr><td><strong>Backend</strong></td><td>Java · Spring Boot</td></tr>
+      <tr><td><strong>Frontend</strong></td><td>TypeScript · React</td></tr>
+      <tr><td><strong>Database</strong></td><td>MySQL · Redis</td></tr>
+      <tr><td><strong>DevOps</strong></td><td>Linux · Docker</td></tr>
     </tbody>
   </table>
 </div>
